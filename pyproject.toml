@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vibeforge"
+version = "0.1.0"
+description = "The 15-prompt vibe-coding system: PRD to debugging, as prompts, agent skills, and a scaffolding CLI."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+
+[project.scripts]
+vibeforge = "vibeforge.cli:main"
+
+[tool.setuptools]
+packages = ["vibeforge"]
